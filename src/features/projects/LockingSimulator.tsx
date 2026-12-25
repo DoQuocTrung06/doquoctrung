@@ -297,7 +297,7 @@ export function LockingSimulator() {
               type="button"
               onClick={runSimulation}
               disabled={running}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0F4C81] text-white text-[13px] font-medium hover:opacity-90 disabled:opacity-50 transition-opacity cursor-pointer"
+              className="btn-glass-dark inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium disabled:opacity-50 cursor-pointer"
             >
               <Play className="w-3.5 h-3.5" aria-hidden="true" />
               <span>{locale === 'vi' ? 'Chạy mô phỏng' : 'Run'}</span>

@@ -24,7 +24,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
   },
   {
     id: 'infra',
-    title: { vi: 'Hạ tầng và Giám sát', en: 'Infrastructure & Monitoring' },
+    title: { vi: 'DevOps và Công cụ', en: 'DevOps & Tools' },
     items: ['Docker', 'Docker Compose', 'Git', 'Postman', 'Prometheus', 'Grafana'],
   },
   {

@@ -3,14 +3,9 @@ import type { ArchiveProject, FeaturedProject } from '../../shared/types'
 export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
     id: 'hotpot',
-    code: '01',
     title: {
       vi: 'Hệ thống Nhà hàng Lẩu À la carte',
       en: 'Alacarte Hotpot Restaurant System',
-    },
-    category: {
-      vi: 'Microservices',
-      en: 'Microservices',
     },
     period: '09/2026 – 12/2026',
     role: {
@@ -36,7 +31,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
         'Phát triển 3 dịch vụ lõi (order, payment, promotion) và worker bất đồng bộ qua RabbitMQ Saga bằng Python, FastAPI, PostgreSQL và Docker.',
         'Tích hợp thanh toán tiền mặt, SePay VietQR và cơ chế Idempotency trả mã 409 khi phát hiện request trùng lặp.',
         'Khảo sát nghiệp vụ F&B, thiết kế luồng Quản lý Hạn sử dụng (HSD) và giao diện Báo cáo Doanh thu, Giá vốn, Khuyến mãi, Đánh giá.',
-        'Kiểm thử tích hợp đa dịch vụ, đọc log Docker, debug luồng Frontend đến API đến Webhook đến Database và giám sát chỉ số qua Prometheus, Grafana.',
+        'Kiểm thử tích hợp đa dịch vụ, phân tích log Docker, debug luồng Frontend → API → Webhook → Database và giám sát chỉ số qua Prometheus, Grafana.',
       ],
       en: [
         'Built 3 core services (order, payment, promotion) and async RabbitMQ Saga workers using Python, FastAPI, PostgreSQL, and Docker.',
@@ -99,14 +94,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   },
   {
     id: 'koin',
-    code: '02',
     title: {
       vi: 'Koin — Chi tiêu & Quỹ nhóm',
       en: 'Koin — Expense & Group Fund',
-    },
-    category: {
-      vi: 'PostgreSQL Concurrency',
-      en: 'PostgreSQL Concurrency',
     },
     period: '10/2026 – 11/2026',
     role: {
@@ -128,16 +118,14 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     ],
     contributions: {
       vi: [
-        'Xây dựng ứng dụng Android (Java) kết nối Supabase (PostgreSQL, REST API, Storage, Auth), tích hợp VietQR và xuất báo cáo PDF, CSV.',
+        'Xây dựng ứng dụng Android (Java) kết nối Supabase (PostgreSQL, REST API, Storage, Auth), tích hợp VietQR và xuất báo cáo Excel, Web, CSV.',
         'Đồng bộ biến động số dư thời gian thực cho các thành viên qua WebSocket.',
         'Áp dụng Idempotency key cho giao dịch định kỳ và Pessimistic Locking (SELECT ... FOR UPDATE) trên PostgreSQL để ngăn chặn race condition.',
-        'Đang mở rộng thêm Optimistic Locking (cột version), lock_timeout chuẩn hóa lỗi tranh chấp và bài test đồng thời.',
       ],
       en: [
-        'Developed an Android (Java) client connected to Supabase (PostgreSQL, REST API, Storage, Auth) with VietQR integration and PDF, CSV reporting.',
+        'Developed an Android (Java) client connected to Supabase (PostgreSQL, REST API, Storage, Auth) with VietQR integration and Excel, Web, CSV reporting.',
         'Synced group balance updates in real time using WebSocket.',
         'Applied idempotency keys for recurring entries and PostgreSQL Pessimistic Locking (SELECT ... FOR UPDATE) to prevent race conditions.',
-        'Currently adding optimistic locking (version column), lock_timeout error handling, and concurrent withdrawal tests.',
       ],
     },
     stack: ['PostgreSQL', 'Supabase', 'Java Android', 'WebSocket', 'VietQR'],
@@ -187,14 +175,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   },
   {
     id: 'mlp',
-    code: '03',
     title: {
       vi: 'Tối ưu hóa mạng MLP — UCI Dry Bean',
       en: 'MLP Optimization — UCI Dry Bean',
-    },
-    category: {
-      vi: 'Machine Learning',
-      en: 'Machine Learning',
     },
     period: '11/2026',
     role: {

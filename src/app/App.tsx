@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
 import { LanguageProvider } from './LanguageContext'
 import { Header } from '../layout/Header'
@@ -11,12 +11,29 @@ import { ContactSection } from '../features/contact/ContactSection'
 import { EASE_SMOOTH } from '../shared/Motion'
 import type { SectionId } from '../shared/types'
 
+const VALID_SECTIONS: SectionId[] = ['overview', 'projects', 'skills', 'experience', 'contact']
+
+function getInitialSection(): SectionId {
+  const hash = window.location.hash.replace('#', '') as SectionId
+  return VALID_SECTIONS.includes(hash) ? hash : 'overview'
+}
+
 export function App() {
-  const [activeSection, setActiveSection] = useState<SectionId>('overview')
+  const [activeSection, setActiveSection] = useState<SectionId>(getInitialSection)
   const [selectedProjectId, setSelectedProjectId] = useState<string>('hotpot')
+
+  useEffect(() => {
+    const onHashChange = () => setActiveSection(getInitialSection())
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
 
   const handleSelectSection = (next: SectionId) => {
     setActiveSection(next)
+    const nextHash = next === 'overview' ? '' : `#${next}`
+    if (window.location.hash !== nextHash) {
+      window.history.replaceState(null, '', nextHash || window.location.pathname)
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 

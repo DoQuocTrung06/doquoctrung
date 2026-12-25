@@ -12,9 +12,7 @@ export interface ProjectMediaItem {
 
 export interface FeaturedProject {
   id: string
-  code: string
   title: LocalizedText
-  category: LocalizedText
   period: string
   role: LocalizedText
   repoUrl: string
@@ -32,7 +30,6 @@ export interface ArchiveProject {
   title: string
   domain: LocalizedText
   summary: LocalizedText
-  note?: LocalizedText
   stack: string[]
   repoUrl: string
 }

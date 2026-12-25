@@ -86,7 +86,6 @@ pre,
 }
 
 .btn-glass-dark,
-.btn-glass-accent,
 .btn-glass-light {
   position: relative;
   overflow: hidden;
@@ -116,22 +115,6 @@ pre,
     0 10px 24px rgba(15, 76, 129, 0.28);
 }
 
-.btn-glass-accent {
-  background: linear-gradient(180deg, #165e9e 0%, #0f4c81 100%);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.26),
-    0 8px 22px rgba(15, 76, 129, 0.24);
-}
-
-.btn-glass-accent:hover {
-  transform: translateY(-1.5px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.34),
-    0 12px 28px rgba(15, 76, 129, 0.34);
-}
-
 .btn-glass-light {
   background: rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(10px);
@@ -154,7 +137,6 @@ pre,
 }
 
 .btn-glass-dark::after,
-.btn-glass-accent::after,
 .btn-glass-light::after {
   content: '';
   position: absolute;
@@ -174,14 +156,12 @@ pre,
 }
 
 .btn-glass-dark:hover::after,
-.btn-glass-accent:hover::after,
 .btn-glass-light:hover::after {
   transform: translateX(260%) skewX(-22deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
   .btn-glass-dark::after,
-  .btn-glass-accent::after,
   .btn-glass-light::after {
     display: none;
   }
