@@ -4,9 +4,16 @@ export function Footer() {
   const { locale } = useLanguage()
 
   return (
-    <footer className="border-t border-black/[0.08] bg-[#F5F5F7]">
-      <div className="max-w-6xl mx-auto px-6 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] text-[#6E6E73]">
-        <span>© 2026 Đỗ Quốc Trung</span>
+    <footer className="border-t border-black/[0.08] bg-[#ECEEF1]/80 backdrop-blur-sm">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] text-[#6E6E73]">
+        <div className="inline-flex items-center gap-2.5">
+          <img
+            src="/favicon.png"
+            alt=""
+            className="w-5 h-5 rounded-[5px] object-contain shrink-0"
+          />
+          <span>© 2026 Đỗ Quốc Trung</span>
+        </div>
         <div className="flex items-center gap-6">
           <a
             href="https://github.com/DoQuocTrung06"

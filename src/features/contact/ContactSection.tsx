@@ -40,8 +40,8 @@ export function ContactSection() {
 
               <p className="text-[16.5px] text-[#6E6E73] leading-relaxed">
                 {locale === 'vi'
-                  ? 'Backend Developer Intern · TP. Hồ Chí Minh'
-                  : 'Backend Developer Intern · Ho Chi Minh City'}
+                  ? 'Software Engineering · TP. Hồ Chí Minh'
+                  : 'Software Engineering · Ho Chi Minh City'}
               </p>
             </div>
 

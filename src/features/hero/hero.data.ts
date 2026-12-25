@@ -6,7 +6,7 @@ export interface HeroMetric {
 }
 
 export const HERO_DATA = {
-  role: 'Backend Developer Intern',
+  role: 'Software Engineering',
   location: { vi: 'TP. Hồ Chí Minh', en: 'Ho Chi Minh City' } as LocalizedText,
   name: 'Đỗ Quốc Trung',
   summary: {
