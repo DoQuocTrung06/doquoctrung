@@ -1,0 +1,8 @@
+export const CONTACT_DATA = {
+  email: 'doquoctrung2k@gmail.com',
+  gmailComposeUrl: 'https://mail.google.com/mail/?view=cm&fs=1&to=doquoctrung2k@gmail.com',
+  phone: '0392934291',
+  githubUrl: 'https://github.com/DoQuocTrung06',
+  githubHandle: 'github.com/DoQuocTrung06',
+  resumeUrl: '/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf',
+}
