@@ -47,28 +47,32 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
   return (
     <div className="mb-2 lg:mb-0">
       <div className="relative rounded-2xl bg-[#F5F5F7] border border-black/[0.06] overflow-hidden p-2.5 sm:p-4">
-        <div className="relative flex items-center justify-center">
-          <AnimatePresence mode="wait">
+        <div
+          className={`relative w-full ${
+            isMobileShot ? 'h-[360px] sm:h-[400px]' : 'aspect-[16/10]'
+          }`}
+        >
+          <AnimatePresence initial={false}>
             <motion.div
               key={current.src}
-              initial={{ opacity: 0, scale: 0.985, y: 6 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.985, y: -6 }}
-              transition={{ duration: 0.28, ease: EASE_SMOOTH }}
-              className={isMobileShot ? 'inline-block' : 'w-full'}
+              initial={{ opacity: 0, scale: 0.99 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.99 }}
+              transition={{ duration: 0.24, ease: EASE_SMOOTH }}
+              className="absolute inset-0 flex items-center justify-center"
             >
               <TiltCard
                 maxTilt={isMobileShot ? 5 : 3}
                 className={
                   isMobileShot
-                    ? 'rounded-[24px] overflow-hidden border border-black/[0.1] bg-white shadow-[0_16px_40px_rgba(15,23,42,0.12)]'
-                    : 'w-full rounded-xl overflow-hidden border border-black/[0.08] bg-white shadow-[0_12px_32px_rgba(15,23,42,0.08)]'
+                    ? 'max-h-full rounded-[24px] overflow-hidden border border-black/[0.1] bg-white shadow-[0_16px_40px_rgba(15,23,42,0.12)]'
+                    : 'w-full h-full rounded-xl overflow-hidden border border-black/[0.08] bg-white shadow-[0_12px_32px_rgba(15,23,42,0.08)]'
                 }
               >
                 <button
                   type="button"
                   onClick={() => setLightboxOpen(true)}
-                  className="group relative block w-full cursor-zoom-in focus:outline-none"
+                  className="group relative flex items-center justify-center w-full h-full cursor-zoom-in focus:outline-none"
                   aria-label={locale === 'vi' ? 'Phóng to ảnh' : 'Zoom image'}
                 >
                   <img
@@ -76,8 +80,8 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                     alt={current.caption[locale]}
                     className={
                       isMobileShot
-                        ? 'max-h-[400px] w-auto object-contain block'
-                        : 'w-full max-h-[380px] object-contain block mx-auto'
+                        ? 'max-h-[360px] sm:max-h-[400px] w-auto object-contain block'
+                        : 'w-full h-full object-contain block'
                     }
                   />
                 </button>
@@ -91,7 +95,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                 type="button"
                 onClick={showPrev}
                 aria-label={locale === 'vi' ? 'Ảnh trước' : 'Previous image'}
-                className="absolute left-1.5 top-1/2 -translate-y-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/88 backdrop-blur-xs border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
+                className="absolute left-1.5 top-1/2 -translate-y-1/2 z-30 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/90 backdrop-blur-xs border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -99,7 +103,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                 type="button"
                 onClick={showNext}
                 aria-label={locale === 'vi' ? 'Ảnh tiếp theo' : 'Next image'}
-                className="absolute right-1.5 top-1/2 -translate-y-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/88 backdrop-blur-xs border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 z-30 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/90 backdrop-blur-xs border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
               >
                 <ChevronRight className="w-4 h-4" aria-hidden="true" />
               </button>
