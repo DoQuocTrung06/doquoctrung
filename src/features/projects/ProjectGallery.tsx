@@ -54,19 +54,33 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
           <button
             type="button"
             onClick={() => setLightboxOpen(true)}
-            className="group relative flex items-center justify-center w-full h-full cursor-zoom-in focus:outline-none"
+            className="group relative block w-full h-full cursor-zoom-in focus:outline-none"
             aria-label={locale === 'vi' ? 'Phóng to ảnh' : 'Zoom image'}
           >
-            <img
-              key={current.src}
-              src={current.src}
-              alt={current.caption[locale]}
-              className={
-                isMobileShot
-                  ? 'max-h-[360px] sm:max-h-[400px] w-auto rounded-[22px] border border-black/[0.1] bg-white shadow-[0_12px_32px_rgba(15,23,42,0.12)] object-contain block'
-                  : 'w-full h-full rounded-xl border border-black/[0.08] bg-white shadow-[0_10px_28px_rgba(15,23,42,0.08)] object-contain block'
-              }
-            />
+            {items.map((item, idx) => {
+              const active = idx === activeIndex
+              const itemIsMobile = item.aspect === 'mobile'
+              return (
+                <div
+                  key={item.src}
+                  className={`absolute inset-0 flex items-center justify-center transition-opacity duration-200 ${
+                    active ? 'opacity-100 z-10' : 'opacity-0 pointer-events-none z-0'
+                  }`}
+                >
+                  <img
+                    src={item.src}
+                    alt={item.caption[locale]}
+                    loading="eager"
+                    decoding="async"
+                    className={
+                      itemIsMobile
+                        ? 'max-h-[360px] sm:max-h-[400px] w-auto rounded-[22px] border border-black/[0.1] bg-white shadow-[0_12px_32px_rgba(15,23,42,0.12)] object-contain block'
+                        : 'w-full h-full rounded-xl border border-black/[0.08] bg-white shadow-[0_10px_28px_rgba(15,23,42,0.08)] object-contain block'
+                    }
+                  />
+                </div>
+              )
+            })}
           </button>
 
           {items.length > 1 && (
