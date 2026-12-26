@@ -5,7 +5,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-black/[0.08] bg-[#ECEEF1]/80 backdrop-blur-sm">
-      <div className="max-w-6xl mx-auto px-6 sm:px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] text-[#6E6E73]">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8 pt-7 pb-24 md:pb-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] text-[#6E6E73]">
         <div className="inline-flex items-center gap-2.5">
           <img
             src="/favicon.png"

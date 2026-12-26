@@ -114,7 +114,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       'Supabase Auth · REST',
       'PostgreSQL RPC (FOR UPDATE)',
       'WebSocket Realtime',
-      'VietQR · PDF · CSV',
+      'VietQR · Excel · CSV',
     ],
     contributions: {
       vi: [

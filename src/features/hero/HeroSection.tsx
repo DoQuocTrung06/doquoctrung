@@ -70,12 +70,12 @@ export function HeroSection({ onOpenProjects }: HeroSectionProps) {
           >
             <TiltCard
               maxTilt={8}
-              className="rounded-[20px] overflow-hidden border border-black/[0.08] bg-white shadow-[0_12px_30px_rgba(15,23,42,0.08)]"
+              className="max-w-[240px] mx-auto lg:max-w-none rounded-[20px] overflow-hidden border border-black/[0.08] bg-white shadow-[0_12px_30px_rgba(15,23,42,0.08)]"
             >
               <img
                 src="/avatar.jpg"
                 alt="Đỗ Quốc Trung"
-                className="w-full h-full min-h-[240px] max-h-[300px] lg:max-h-none object-cover object-top block"
+                className="w-full h-full aspect-[3/4] lg:aspect-auto object-cover object-top block"
               />
             </TiltCard>
           </motion.div>

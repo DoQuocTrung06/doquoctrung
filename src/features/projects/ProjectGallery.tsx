@@ -130,7 +130,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                     <img
                       src={item.src}
                       alt=""
-                      className="h-8 w-11 object-cover object-top block bg-white"
+                      className="h-8 w-10 sm:w-11 object-cover object-top block bg-white"
                     />
                   </button>
                 )
