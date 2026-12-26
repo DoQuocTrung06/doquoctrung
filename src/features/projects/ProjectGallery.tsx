@@ -45,9 +45,9 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
   const showNext = () => setActiveIndex((prev) => (prev + 1) % items.length)
 
   return (
-    <div className="mb-8">
-      <div className="relative rounded-2xl bg-[#F5F5F7] border border-black/[0.06] overflow-hidden p-4 sm:p-6">
-        <div className="relative flex items-center justify-center min-h-[260px] sm:min-h-[340px]">
+    <div className="mb-2 lg:mb-0">
+      <div className="relative rounded-2xl bg-[#F5F5F7] border border-black/[0.06] overflow-hidden p-2.5 sm:p-4">
+        <div className="relative flex items-center justify-center">
           <AnimatePresence mode="wait">
             <motion.div
               key={current.src}
@@ -77,7 +77,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                     className={
                       isMobileShot
                         ? 'max-h-[400px] w-auto object-contain block'
-                        : 'w-full max-h-[400px] object-contain block mx-auto'
+                        : 'w-full max-h-[380px] object-contain block mx-auto'
                     }
                   />
                 </button>
@@ -91,7 +91,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                 type="button"
                 onClick={showPrev}
                 aria-label={locale === 'vi' ? 'Ảnh trước' : 'Previous image'}
-                className="absolute left-0 sm:left-1 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
+                className="absolute left-1.5 top-1/2 -translate-y-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/88 backdrop-blur-xs border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -99,7 +99,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                 type="button"
                 onClick={showNext}
                 aria-label={locale === 'vi' ? 'Ảnh tiếp theo' : 'Next image'}
-                className="absolute right-0 sm:right-1 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/88 backdrop-blur-xs border border-black/[0.1] text-[#1D1D1F] flex items-center justify-center hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors shadow-xs cursor-pointer"
               >
                 <ChevronRight className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -107,12 +107,12 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
           )}
         </div>
 
-        <div className="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <span className="font-mono text-[12.5px] text-[#6E6E73]">
+        <div className="mt-3 flex flex-col gap-2.5">
+          <span className="font-mono text-[12.5px] text-[#6E6E73] leading-snug">
             {current.caption[locale]}
           </span>
           {items.length > 1 && (
-            <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+            <div className="flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5">
               {items.map((item, idx) => {
                 const active = idx === activeIndex
                 return (
@@ -120,7 +120,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                     key={item.src}
                     type="button"
                     onClick={() => setActiveIndex(idx)}
-                    className={`relative rounded-lg overflow-hidden border transition-all cursor-pointer shrink-0 ${
+                    className={`relative flex-1 min-w-[38px] max-w-[52px] rounded-lg overflow-hidden border transition-all cursor-pointer shrink-0 ${
                       active
                         ? 'border-[#0F4C81] ring-2 ring-[#0F4C81]/20 opacity-100'
                         : 'border-black/[0.1] opacity-60 hover:opacity-100'
@@ -130,7 +130,7 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
                     <img
                       src={item.src}
                       alt=""
-                      className="h-8 w-10 sm:w-11 object-cover object-top block bg-white"
+                      className="h-8 w-full object-cover object-top block bg-white"
                     />
                   </button>
                 )
