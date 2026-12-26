@@ -5,7 +5,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'hotpot',
     title: {
       vi: 'Hệ thống Nhà hàng Lẩu À la carte',
-      en: 'Alacarte Hotpot Restaurant System',
+      en: 'À la carte Hotpot Restaurant System',
     },
     period: '09/2026 – 12/2026',
     role: {

@@ -15,8 +15,10 @@ interface LogEntry {
 const INITIAL_BALANCE = 100000
 const WITHDRAW_AMOUNT = 70000
 
-function formatVnd(amount: number) {
-  return `${amount.toLocaleString('vi-VN')}đ`
+function formatVnd(amount: number, locale: 'vi' | 'en') {
+  return locale === 'vi'
+    ? `${amount.toLocaleString('vi-VN')}đ`
+    : `${amount.toLocaleString('en-US')} VND`
 }
 
 export function LockingSimulator() {
@@ -107,7 +109,7 @@ export function LockingSimulator() {
         setProgressA(100)
         setToneA('ok')
         setBalance(INITIAL_BALANCE - WITHDRAW_AMOUNT)
-        setStatusA('COMMIT: 30.000đ')
+        setStatusA(locale === 'vi' ? 'COMMIT: 30.000đ' : 'COMMIT: 30,000 VND')
         appendLog({
           time: '1050ms',
           tone: 'ok',
@@ -168,7 +170,7 @@ export function LockingSimulator() {
       setProgressA(100)
       setToneA('ok')
       setBalance(INITIAL_BALANCE - WITHDRAW_AMOUNT)
-      setStatusA('COMMIT: 30.000đ')
+      setStatusA(locale === 'vi' ? 'COMMIT: 30.000đ' : 'COMMIT: 30,000 VND')
       appendLog({
         time: '1150ms',
         tone: 'ok',
@@ -208,7 +210,9 @@ export function LockingSimulator() {
             {locale === 'vi' ? 'Mô phỏng tranh chấp số dư quỹ nhóm' : 'Concurrent Withdrawal Simulation'}
           </h4>
           <p className="text-[14px] font-mono text-[#6E6E73] mt-0.5">
-            balance = 100.000đ · Tx A (-70.000đ) · Tx B (-70.000đ)
+            {locale === 'vi'
+              ? 'balance = 100.000đ · Tx A (-70.000đ) · Tx B (-70.000đ)'
+              : 'balance = 100,000 VND · Tx A (-70,000 VND) · Tx B (-70,000 VND)'}
           </p>
         </div>
 
@@ -251,7 +255,7 @@ export function LockingSimulator() {
               balance < 0 ? 'text-rose-700' : 'text-[#1D1D1F]'
             }`}
           >
-            {formatVnd(balance)}
+            {formatVnd(balance, locale)}
           </span>
           <span
             className={`inline-flex items-center gap-1.5 font-mono text-[11px] font-medium px-2.5 py-1 rounded-full ${

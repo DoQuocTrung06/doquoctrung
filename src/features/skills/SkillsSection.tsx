@@ -58,7 +58,7 @@ export function SkillsSection() {
                   </h3>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
-                  {group.items.map((item) => (
+                  {group.items[locale].map((item) => (
                     <span
                       key={item}
                       className="font-mono text-[12.5px] px-2.5 py-1 rounded-lg bg-[#F5F5F7] text-[#1D1D1F] border border-black/[0.06]"

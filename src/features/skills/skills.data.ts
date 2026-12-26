@@ -3,39 +3,57 @@ import type { LocalizedText } from '../../shared/types'
 export interface SkillGroup {
   id: string
   title: LocalizedText
-  items: string[]
+  items: Record<'vi' | 'en', string[]>
 }
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: 'languages',
     title: { vi: 'Ngôn ngữ', en: 'Languages' },
-    items: ['Python (FastAPI – cơ bản)', 'SQL', 'Java (Android – làm quen)'],
+    items: {
+      vi: ['Python (FastAPI – cơ bản)', 'SQL', 'Java (Android – làm quen)'],
+      en: ['Python (FastAPI – Basic)', 'SQL', 'Java (Android – Familiar)'],
+    },
   },
   {
     id: 'architecture',
     title: { vi: 'Kiến trúc và API', en: 'Architecture & API' },
-    items: ['Microservices', 'SOA', 'RESTful API', 'WebSocket', 'Webhook', 'RabbitMQ Saga', 'RBAC'],
+    items: {
+      vi: ['Microservices', 'SOA', 'RESTful API', 'WebSocket', 'Webhook', 'RabbitMQ Saga', 'RBAC'],
+      en: ['Microservices', 'SOA', 'RESTful API', 'WebSocket', 'Webhook', 'RabbitMQ Saga', 'RBAC'],
+    },
   },
   {
     id: 'database',
     title: { vi: 'Cơ sở dữ liệu', en: 'Databases' },
-    items: ['PostgreSQL (Supabase)', 'MySQL', 'Idempotency', 'Pessimistic Locking'],
+    items: {
+      vi: ['PostgreSQL (Supabase)', 'MySQL', 'Idempotency', 'Pessimistic Locking'],
+      en: ['PostgreSQL (Supabase)', 'MySQL', 'Idempotency', 'Pessimistic Locking'],
+    },
   },
   {
     id: 'infra',
     title: { vi: 'DevOps và Công cụ', en: 'DevOps & Tools' },
-    items: ['Docker', 'Docker Compose', 'Git', 'Postman', 'Prometheus', 'Grafana'],
+    items: {
+      vi: ['Docker', 'Docker Compose', 'Git', 'Postman', 'Prometheus', 'Grafana'],
+      en: ['Docker', 'Docker Compose', 'Git', 'Postman', 'Prometheus', 'Grafana'],
+    },
   },
   {
     id: 'analysis',
     title: { vi: 'Phân tích và Kiểm thử', en: 'Analysis & Testing' },
-    items: ['Phân tích nghiệp vụ (BA)', 'UML', 'Sequence Diagram', 'Debug API – DB'],
+    items: {
+      vi: ['Phân tích nghiệp vụ (BA)', 'UML', 'Sequence Diagram', 'Debug API – DB'],
+      en: ['Business Analysis (BA)', 'UML', 'Sequence Diagram', 'API – DB Debugging'],
+    },
   },
   {
     id: 'ml',
     title: { vi: 'Học máy', en: 'Machine Learning' },
-    items: ['PyTorch (cơ bản)', 'scikit-learn', 'MLP'],
+    items: {
+      vi: ['PyTorch (cơ bản)', 'scikit-learn', 'MLP'],
+      en: ['PyTorch (Basic)', 'scikit-learn', 'MLP'],
+    },
   },
 ]
 

@@ -105,7 +105,7 @@ export function ContactSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white border border-black/[0.1] text-[#1D1D1F] hover:border-[#0F4C81] hover:text-[#0F4C81] transition-colors"
-                  aria-label={locale === 'vi' ? 'Mở ứng dụng email' : 'Open email client'}
+                  aria-label={locale === 'vi' ? 'Mở soạn thư Gmail' : 'Open Gmail compose'}
                 >
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
