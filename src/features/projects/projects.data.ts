@@ -22,7 +22,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       'Frontend UI',
       'API Gateway',
       'Order · Payment · Promotion',
-      'RabbitMQ Saga (4 workers)',
+      'RabbitMQ Saga',
       'PostgreSQL',
       'Prometheus · Grafana',
     ],

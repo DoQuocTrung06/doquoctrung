@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { useLanguage } from '../../app/LanguageContext'
 import { EASE_SMOOTH } from '../../shared/Motion'
-import { TiltCard } from '../../shared/TiltCard'
 import type { ProjectMediaItem } from '../../shared/types'
 
 interface ProjectGalleryProps {
@@ -52,42 +51,23 @@ export function ProjectGallery({ items }: ProjectGalleryProps) {
             isMobileShot ? 'h-[360px] sm:h-[400px]' : 'aspect-[16/10]'
           }`}
         >
-          <AnimatePresence initial={false}>
-            <motion.div
+          <button
+            type="button"
+            onClick={() => setLightboxOpen(true)}
+            className="group relative flex items-center justify-center w-full h-full cursor-zoom-in focus:outline-none"
+            aria-label={locale === 'vi' ? 'Phóng to ảnh' : 'Zoom image'}
+          >
+            <img
               key={current.src}
-              initial={{ opacity: 0, scale: 0.99 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.99 }}
-              transition={{ duration: 0.24, ease: EASE_SMOOTH }}
-              className="absolute inset-0 flex items-center justify-center"
-            >
-              <TiltCard
-                maxTilt={isMobileShot ? 5 : 3}
-                className={
-                  isMobileShot
-                    ? 'max-h-full rounded-[24px] overflow-hidden border border-black/[0.1] bg-white shadow-[0_16px_40px_rgba(15,23,42,0.12)]'
-                    : 'w-full h-full rounded-xl overflow-hidden border border-black/[0.08] bg-white shadow-[0_12px_32px_rgba(15,23,42,0.08)]'
-                }
-              >
-                <button
-                  type="button"
-                  onClick={() => setLightboxOpen(true)}
-                  className="group relative flex items-center justify-center w-full h-full cursor-zoom-in focus:outline-none"
-                  aria-label={locale === 'vi' ? 'Phóng to ảnh' : 'Zoom image'}
-                >
-                  <img
-                    src={current.src}
-                    alt={current.caption[locale]}
-                    className={
-                      isMobileShot
-                        ? 'max-h-[360px] sm:max-h-[400px] w-auto object-contain block'
-                        : 'w-full h-full object-contain block'
-                    }
-                  />
-                </button>
-              </TiltCard>
-            </motion.div>
-          </AnimatePresence>
+              src={current.src}
+              alt={current.caption[locale]}
+              className={
+                isMobileShot
+                  ? 'max-h-[360px] sm:max-h-[400px] w-auto rounded-[22px] border border-black/[0.1] bg-white shadow-[0_12px_32px_rgba(15,23,42,0.12)] object-contain block'
+                  : 'w-full h-full rounded-xl border border-black/[0.08] bg-white shadow-[0_10px_28px_rgba(15,23,42,0.08)] object-contain block'
+              }
+            />
+          </button>
 
           {items.length > 1 && (
             <>
