@@ -27,7 +27,7 @@ public/
 src/
 ├── main.tsx
 ├── app/         (App.tsx, LanguageContext.tsx, styles.css)
-├── layout/      (Header.tsx, Footer.tsx)
+├── layout/      (nav.config.ts, Header.tsx, MobileBottomDock.tsx, Footer.tsx)
 ├── features/    (hero, projects, skills, experience, contact)
 └── shared/      (Motion.tsx, TiltCard.tsx, types.ts)
 ```
