@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowDownToLine, Briefcase, Cpu, FolderKanban, Home, Mail } from 'lucide-react'
+import { ArrowDownToLine, Briefcase, FolderKanban, Home, Layers, Mail } from 'lucide-react'
 import { useLanguage } from '../app/LanguageContext'
 import { EASE_SMOOTH } from '../shared/Motion'
 import type { LocalizedText, SectionId } from '../shared/types'
@@ -29,7 +29,7 @@ function renderNavIcon(id: SectionId) {
     case 'projects':
       return <FolderKanban className="w-4 h-4" aria-hidden="true" />
     case 'skills':
-      return <Cpu className="w-4 h-4" aria-hidden="true" />
+      return <Layers className="w-4 h-4" aria-hidden="true" />
     case 'experience':
       return <Briefcase className="w-4 h-4" aria-hidden="true" />
     case 'contact':
@@ -149,7 +149,7 @@ export function Header({ activeSection, onSelectSection }: HeaderProps) {
       </header>
 
       <nav
-        className="md:hidden fixed bottom-3 left-3 right-3 z-50 mx-auto max-w-md rounded-full bg-white/82 backdrop-blur-xl border border-black/[0.08] p-1 shadow-[0_12px_32px_rgba(15,23,42,0.14),inset_0_1px_0_rgba(255,255,255,0.95)]"
+        className="md:hidden fixed bottom-3 left-2 right-2 z-50 mx-auto max-w-md rounded-full bg-white/85 backdrop-blur-xl border border-black/[0.08] p-1 shadow-[0_12px_32px_rgba(15,23,42,0.14),inset_0_1px_0_rgba(255,255,255,0.95)]"
         aria-label="Mobile"
         style={{ marginBottom: 'env(safe-area-inset-bottom, 0px)' }}
       >
@@ -161,7 +161,7 @@ export function Header({ activeSection, onSelectSection }: HeaderProps) {
                 key={item.id}
                 type="button"
                 onClick={() => onSelectSection(item.id)}
-                className={`relative flex flex-col items-center justify-center gap-0.5 py-2 px-1 rounded-full text-[10.5px] font-medium transition-colors cursor-pointer ${
+                className={`relative flex flex-col items-center justify-center gap-0.5 py-2 px-0.5 rounded-full text-[10px] tracking-[-0.01em] font-medium transition-colors cursor-pointer ${
                   isActive ? 'text-white' : 'text-[#6E6E73]'
                 }`}
               >
@@ -173,7 +173,7 @@ export function Header({ activeSection, onSelectSection }: HeaderProps) {
                   />
                 )}
                 <span className="relative z-10">{renderNavIcon(item.id)}</span>
-                <span className="relative z-10 truncate max-w-full leading-none">
+                <span className="relative z-10 whitespace-nowrap leading-none">
                   {item.mobileLabel[locale]}
                 </span>
               </button>
