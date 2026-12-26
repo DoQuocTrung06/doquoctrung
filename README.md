@@ -5,20 +5,38 @@ Website portfolio cá nhân xây dựng bằng **React (Vite)**, **TypeScript**,
 - **Live Demo:** https://doquoctrung.pages.dev
 - **Repository:** https://github.com/DoQuocTrung06/doquoctrung
 
-## Tính năng chính
+![Preview Portfolio — Đỗ Quốc Trung](docs/preview.jpg)
+
+## Nội dung chính
+
+- **Tổng quan:** Giới thiệu bản thân, định hướng **Backend / Software Engineer Intern**, GPA (`7.74 / 10`), chương trình **4+1 Thạc sĩ KHMT (TDTU)** và chứng chỉ **Aptis ESOL B2 (Reading C1, Listening C1)**.
+- **Dự án trọng tâm:** Trình bày theo cấu trúc *Bài toán kỹ thuật → Đóng góp chính → Luồng kiến trúc → Ảnh sản phẩm thực tế*:
+  - **Hệ thống Nhà hàng Lẩu À la carte** (`FastAPI · RabbitMQ Saga · PostgreSQL · Docker · Prometheus/Grafana`)
+  - **Koin — Chi tiêu & Quỹ nhóm** (`Android/Java · Supabase · WebSocket · PostgreSQL FOR UPDATE`), kèm **mô phỏng tương tác tranh chấp số dư**
+  - **Tối ưu hóa mạng MLP — UCI Dry Bean** (`Python · PyTorch · scikit-learn`)
+- **Dự án mở rộng:** `Magic Whiteboard` (WebSocket, IAM), `N-Queens Solver` (Python, PySAT), `Cafe Management MVC` (ASP.NET MVC, C#).
+- **Kỹ năng & Học vấn:** Tách rõ 2 mục độc lập — 6 nhóm kỹ năng song ngữ và thông tin đào tạo ĐH Tôn Đức Thắng / Aptis ESOL.
+- **Kinh nghiệm vận hành:** Kichi-Kichi (Golden Gate Group) và Popeyes Vietnam (VFBS).
+- **Liên hệ:** Mở thẳng **Gmail Web Compose**, sao chép nhanh Email / SĐT, GitHub và tải CV PDF mới nhất.
+
+## Tính năng nổi bật
 
 - Song ngữ **Tiếng Việt / English** (lưu lựa chọn trong `localStorage`).
-- Trình xem ảnh **Lightbox** phóng to kèm điều hướng mũi tên trái/phải và phím `←` / `→` / `Esc`.
-- Mô phỏng tương tác **PostgreSQL Concurrency** (`SELECT ... FOR UPDATE`) trong mục dự án Koin.
-- Chuyển cảnh mượt và hiệu ứng **TiltCard 3D** theo phong cách Daylight Glass.
-- Responsive trên desktop, tablet và mobile.
+- **Floating Bottom Glass Dock** trên mobile (thao tác 1 chạm bằng ngón cái) và pill trượt đen carbon trên desktop.
+- Trình xem ảnh **Lightbox** điều hướng mũi tên trái/phải và phím `←` / `→` / `Esc`.
+- Xếp chồng ảnh tải sẵn (`loading="eager"`) giúp chuyển ảnh tức thì, không giật khung.
+- Đồng bộ **URL hash** (`#projects`, `#skills`, `#experience`, `#contact`) giữ nguyên tab khi tải lại trang.
+- Đầy đủ metadata **Open Graph** (`og:image` URL tuyệt đối) và favicon monogram **`QT`**.
 
 ## Cấu trúc thư mục
 
 ```text
+docs/
+└── preview.jpg
 public/
+├── apple-touch-icon.png
 ├── avatar.jpg
-├── favicon.svg
+├── favicon.png
 ├── CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf
 └── projects/
     ├── hotpot/
