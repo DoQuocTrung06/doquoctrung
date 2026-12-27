@@ -24,6 +24,14 @@ export function Footer() {
             GitHub
           </a>
           <a
+            href="https://www.linkedin.com/in/doquoctrung"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#1D1D1F] transition-colors"
+          >
+            LinkedIn
+          </a>
+          <a
             href="https://mail.google.com/mail/?view=cm&fs=1&to=doquoctrung2k@gmail.com"
             target="_blank"
             rel="noopener noreferrer"

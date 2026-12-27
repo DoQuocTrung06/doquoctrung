@@ -4,6 +4,7 @@ Website portfolio cá nhân xây dựng bằng **React (Vite)**, **TypeScript**,
 
 - **Live Demo:** https://doquoctrung.pages.dev
 - **Repository:** https://github.com/DoQuocTrung06/doquoctrung
+- **LinkedIn:** https://www.linkedin.com/in/doquoctrung
 
 ![Preview Portfolio — Đỗ Quốc Trung](docs/preview.jpg)
 
@@ -17,7 +18,7 @@ Website portfolio cá nhân xây dựng bằng **React (Vite)**, **TypeScript**,
 - **Dự án mở rộng:** `Magic Whiteboard` (WebSocket, IAM), `N-Queens Solver` (Python, PySAT), `Cafe Management MVC` (ASP.NET MVC, C#).
 - **Kỹ năng & Học vấn:** Tách rõ 2 mục độc lập — 6 nhóm kỹ năng song ngữ và thông tin đào tạo ĐH Tôn Đức Thắng / Aptis ESOL.
 - **Kinh nghiệm vận hành:** Kichi-Kichi (Golden Gate Group) và Popeyes Vietnam (VFBS).
-- **Liên hệ:** Mở thẳng **Gmail Web Compose**, sao chép nhanh Email / SĐT, GitHub và tải CV PDF mới nhất.
+- **Liên hệ:** Mở thẳng **Gmail Web Compose**, sao chép nhanh Email / SĐT, GitHub, LinkedIn và tải CV PDF mới nhất.
 
 ## Tính năng nổi bật
 

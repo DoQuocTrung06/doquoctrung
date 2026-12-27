@@ -4,5 +4,7 @@ export const CONTACT_DATA = {
   phone: '0392934291',
   githubUrl: 'https://github.com/DoQuocTrung06',
   githubHandle: 'github.com/DoQuocTrung06',
+  linkedinUrl: 'https://www.linkedin.com/in/doquoctrung',
+  linkedinHandle: 'linkedin.com/in/doquoctrung',
   resumeUrl: '/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf',
 }

@@ -9,8 +9,8 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     },
     period: '09/2026 – 12/2026',
     role: {
-      vi: 'Phát triển Backend, Phân tích nghiệp vụ, Kiểm thử',
-      en: 'Backend Development, Business Analysis, Testing',
+      vi: 'Phát triển Backend, Frontend UI, Phân tích nghiệp vụ, Kiểm thử',
+      en: 'Backend Development, Frontend UI, Business Analysis, Testing',
     },
     repoUrl: 'https://github.com/DoQuocTrung06/alacarte-hotpot-microservices',
     repoLabel: 'alacarte-hotpot-microservices',
@@ -30,13 +30,13 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       vi: [
         'Phát triển 3 dịch vụ lõi (order, payment, promotion) và worker bất đồng bộ qua RabbitMQ Saga bằng Python, FastAPI, PostgreSQL và Docker.',
         'Tích hợp thanh toán tiền mặt, SePay VietQR và cơ chế Idempotency trả mã 409 khi phát hiện request trùng lặp.',
-        'Khảo sát nghiệp vụ F&B, thiết kế luồng Quản lý Hạn sử dụng (HSD) và giao diện Báo cáo Doanh thu, Giá vốn, Khuyến mãi, Đánh giá.',
+        'Khảo sát nghiệp vụ F&B, thiết kế luồng Quản lý Hạn sử dụng (HSD) và xây dựng toàn bộ Frontend UI (khách hàng, phục vụ, bếp KDS, kho, khuyến mãi, RBAC, báo cáo).',
         'Kiểm thử tích hợp đa dịch vụ, phân tích log Docker, debug luồng Frontend → API → Webhook → Database và giám sát chỉ số qua Prometheus, Grafana.',
       ],
       en: [
         'Built 3 core services (order, payment, promotion) and async RabbitMQ Saga workers using Python, FastAPI, PostgreSQL, and Docker.',
         'Integrated cash payments, SePay VietQR, and Idempotency guards returning HTTP 409 on duplicate requests.',
-        'Modeled expiry-date (HSD) inventory workflows from on-site F&B surveys and built UI views for revenue, cost, promotions, and reviews.',
+        'Modeled expiry-date (HSD) inventory workflows from on-site F&B surveys and built the entire Frontend UI (customer, waiter, kitchen KDS, inventory, promotions, RBAC, reports).',
         'Executed multi-service integration debugging across Frontend, API, Webhook, and Database with Docker logs, Prometheus, and Grafana.',
       ],
     },

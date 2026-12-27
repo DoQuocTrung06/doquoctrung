@@ -179,6 +179,33 @@ export function ContactSection() {
                 <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
               </a>
             </TiltCard>
+
+            <TiltCard maxTilt={6} className="surface-card card-interactive p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3.5 sm:gap-4">
+              <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
+                <div className="w-11 h-11 rounded-2xl bg-[#0F4C81]/[0.08] text-[#0F4C81] flex items-center justify-center shrink-0">
+                  <svg className="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                  </svg>
+                </div>
+                <div className="min-w-0">
+                  <div className="font-mono text-[12px] uppercase tracking-wider text-[#6E6E73] mb-0.5">
+                    LinkedIn
+                  </div>
+                  <div className="font-mono text-[14.5px] sm:text-[16.5px] font-semibold text-[#1D1D1F] break-all sm:break-normal sm:truncate">
+                    {CONTACT_DATA.linkedinHandle}
+                  </div>
+                </div>
+              </div>
+              <a
+                href={CONTACT_DATA.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-glass-dark inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-[13px] font-medium self-end sm:self-auto shrink-0"
+              >
+                <span>{locale === 'vi' ? 'Mở' : 'Open'}</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </a>
+            </TiltCard>
           </div>
         </div>
       </div>
