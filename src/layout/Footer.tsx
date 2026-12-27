@@ -40,7 +40,7 @@ export function Footer() {
             Email
           </a>
           <a
-            href="/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf"
+            href="/CV_Do_Quoc_Trung_Backend_Software_Engineer_Intern.pdf"
             download
             className="hover:text-[#1D1D1F] transition-colors"
           >

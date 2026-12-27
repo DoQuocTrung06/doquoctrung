@@ -6,5 +6,5 @@ export const CONTACT_DATA = {
   githubHandle: 'github.com/DoQuocTrung06',
   linkedinUrl: 'https://www.linkedin.com/in/doquoctrung',
   linkedinHandle: 'linkedin.com/in/doquoctrung',
-  resumeUrl: '/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf',
+  resumeUrl: '/CV_Do_Quoc_Trung_Backend_Software_Engineer_Intern.pdf',
 }

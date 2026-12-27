@@ -38,7 +38,7 @@ public/
 ├── apple-touch-icon.png
 ├── avatar.jpg
 ├── favicon.png
-├── CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf
+├── CV_Do_Quoc_Trung_Backend_Software_Engineer_Intern.pdf
 └── projects/
     ├── hotpot/
     ├── koin/

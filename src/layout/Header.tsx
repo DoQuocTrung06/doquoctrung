@@ -109,7 +109,7 @@ export function Header({ activeSection, onSelectSection }: HeaderProps) {
             </div>
 
             <a
-              href="/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf"
+              href="/CV_Do_Quoc_Trung_Backend_Software_Engineer_Intern.pdf"
               download
               className="btn-glass-dark inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-[12.5px] sm:text-[13px] font-medium whitespace-nowrap"
             >
