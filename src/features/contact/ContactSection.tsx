@@ -22,7 +22,7 @@ export function ContactSection() {
     <section className="hero-reflection py-7 lg:py-10">
       <div className="max-w-6xl mx-auto px-6 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-          <div className="lg:col-span-5 surface-card p-6 sm:p-7 flex flex-col justify-between min-h-[260px]">
+          <div className="lg:col-span-5 surface-card p-6 sm:p-7 flex flex-col items-center justify-center text-center min-h-[260px]">
             <div>
               <div className="inline-flex items-center gap-2 font-mono text-[12.5px] font-medium text-emerald-800 bg-emerald-600/10 px-3 py-1.5 rounded-full mb-6">
                 <span className="w-2 h-2 rounded-full bg-emerald-600" aria-hidden="true" />
@@ -45,7 +45,7 @@ export function ContactSection() {
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3 pt-8">
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-8">
               <a
                 href={CONTACT_DATA.gmailComposeUrl}
                 target="_blank"
